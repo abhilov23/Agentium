@@ -65,10 +65,10 @@ importers:
         specifier: ^8.18.2
         version: 8.18.2
       tsx:
-        specifier: ^4.0.0
+        specifier: ^4.23.15
         version: 4.23.15
       typescript:
-        specifier: ^5.0.0
+        specifier: ^5.9.3
         version: 5.9.3
 
   apps/web:
@@ -2229,7 +2229,7 @@ snapshots:
     dependencies:
       '@babel/compat-data': 8.0.0
       '@babel/helper-validator-option': 8.0.0
-      browserslist: 4.28.8
+      browserslist: 4.29.5
       lru-cache: 11.5.2
       semver: 7.8.5
 
