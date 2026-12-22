@@ -18,9 +18,7 @@ There is no hosted browser, cloud relay, or remote session. The MCP server, the 
 - **Live Website:** [https://agentium.abhilov.me/](https://agentium.abhilov.me/)
 - **Demo Video:** [Watch on YouTube](https://youtu.be/1cRZSq4Kqrs)
 
-<a href="https://agentium.abhilov.me/">
-  <img src="assets/website-preview.png" alt="Agentium website preview" width="100%" />
-</a>
+[![Agentium website preview](https://github.com/abhilov23/Agentium/blob/main/assets/website-preview.png?raw=true)](https://agentium.abhilov.me/)
 
 [![Watch Agentium Demo on YouTube](https://img.youtube.com/vi/1cRZSq4Kqrs/maxresdefault.jpg)](https://youtu.be/1cRZSq4Kqrs)
 
