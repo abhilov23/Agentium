@@ -1,6 +1,10 @@
 <img width="2800" height="560" alt="agentium-hero-banner (2)" src="https://github.com/user-attachments/assets/b72bf6cf-5c94-4b88-b479-2414ab098393" />
 
-
+<p align="center">
+  <a href="https://agentium.abhilov.me/"><img src="https://img.shields.io/badge/Website-agentium.abhilov.me-14b8a6?style=for-the-badge" alt="Live Website" /></a>
+  <a href="https://youtu.be/1cRZSq4Kqrs"><img src="https://img.shields.io/badge/Demo%20Video-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Demo Video" /></a>
+  <a href="https://www.npmjs.com/package/agentium-mcp"><img src="https://img.shields.io/npm/v/agentium-mcp?style=for-the-badge&color=cb3837&logo=npm&logoColor=white" alt="npm version" /></a>
+</p>
 
 Agentium is a local-first bridge between an MCP client and your real Chrome browser. The MCP server exposes typed browser tools over stdio, and a Manifest V3 Chrome extension executes those actions in tabs you authorize.
 
@@ -8,6 +12,17 @@ There is no hosted browser, cloud relay, or remote session. The MCP server, the 
 
 > [!WARNING]
 > Browser tools can interact with signed-in websites and sensitive data. Grant site access only when needed, review actions with external effects, and run Agentium only on a machine you trust.
+
+## Website & Demo
+
+- **Live Website:** [https://agentium.abhilov.me/](https://agentium.abhilov.me/)
+- **Demo Video:** [Watch on YouTube](https://youtu.be/1cRZSq4Kqrs)
+
+<a href="https://agentium.abhilov.me/">
+  <img src="assets/website-preview.png" alt="Agentium website preview" width="100%" />
+</a>
+
+[![Watch Agentium Demo on YouTube](https://img.youtube.com/vi/1cRZSq4Kqrs/maxresdefault.jpg)](https://youtu.be/1cRZSq4Kqrs)
 
 ## Highlights
 
